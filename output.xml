@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.12 on win32)" generated="2026-02-25T16:23:27.015857" rpa="false" schemaversion="5">
+<suite id="s1" name="Registertestcase" source="C:\Users\case\Desktop\testdemo\testcases\Registertestcase.robot">
+<test id="s1-t1" name="register" line="12">
+<kw name="Open page" owner="CommonKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:27.239224" level="INFO">Opening browser 'chrome' to base url 'https://futureskill.co/'.</msg>
+<arg>${baseUrl}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-25T16:23:27.239013" elapsed="3.189317"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-25T16:23:30.428645" elapsed="0.119381"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:27.238405" elapsed="3.309863"/>
+</kw>
+<kw name="Handle popup and close popup" owner="HomePageKeywords">
+<kw name="Wait until page contains element then verify text" owner="CommonKeywords">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected_text}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-25T16:23:30.554774" elapsed="0.470520"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:31.223613" level="INFO">Current page contains text 'สมัครสมาชิก'.</msg>
+<arg>${expected_text}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-25T16:23:31.025641" elapsed="0.198092"/>
+</kw>
+<arg>สมัครสมาชิก</arg>
+<status status="PASS" start="2026-02-25T16:23:30.554185" elapsed="0.669670"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:30.550953" elapsed="0.672969"/>
+</kw>
+<kw name="Open page to register" owner="HomePageKeywords">
+<kw name="Wait until element is ready then click element" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:31.225830" elapsed="0.050758"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:31.276792" elapsed="0.362821"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:31.640559" level="INFO">Clicking button 'xpath=//button[text()='สมัครสมาชิก']'.</msg>
+<arg>${locator}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:31.640005" elapsed="1.385490"/>
+</kw>
+<arg>xpath=//button[text()='สมัครสมาชิก']</arg>
+<status status="PASS" start="2026-02-25T16:23:31.225075" elapsed="1.800599"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:31.224394" elapsed="1.801391"/>
+</kw>
+<kw name="Input text to email" owner="RegisterKeywords">
+<kw name="Wait until element is ready then scroll and input text" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:33.028610" elapsed="0.087880"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:33.116754" elapsed="0.279874"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:33.397218" level="INFO">Typing text 'testttt123@gmail.com' into text field 'name=email'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:33.396856" elapsed="0.374607"/>
+</kw>
+<arg>name=email</arg>
+<arg>${email}</arg>
+<status status="PASS" start="2026-02-25T16:23:33.027091" elapsed="0.744566"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:33.026248" elapsed="0.745525"/>
+</kw>
+<kw name="Input text to firstname" owner="RegisterKeywords">
+<kw name="Wait until element is ready then scroll and input text" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:33.773300" elapsed="0.069847"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:33.843527" elapsed="0.278582"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:34.122887" level="INFO">Typing text 'suparoek' into text field 'name=firstName'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:34.122423" elapsed="0.119775"/>
+</kw>
+<arg>name=firstName</arg>
+<arg>${name}</arg>
+<status status="PASS" start="2026-02-25T16:23:33.772807" elapsed="0.469669"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:33.772250" elapsed="0.470359"/>
+</kw>
+<kw name="Input text to lastname" owner="RegisterKeywords">
+<kw name="Wait until element is ready then scroll and input text" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:34.246138" elapsed="0.034096"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:34.280563" elapsed="0.278538"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:34.560149" level="INFO">Typing text 'didada' into text field 'name=lastName'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:34.559445" elapsed="0.125198"/>
+</kw>
+<arg>name=lastName</arg>
+<arg>${sur_name}</arg>
+<status status="PASS" start="2026-02-25T16:23:34.243922" elapsed="0.440909"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:34.243193" elapsed="0.441752"/>
+</kw>
+<kw name="Input text to phoneNumber" owner="RegisterKeywords">
+<kw name="Input text to lastname" owner="RegisterKeywords">
+<kw name="Wait until element is ready then scroll and input text" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:34.686811" elapsed="0.025340"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:34.712687" elapsed="0.267539"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:34.980695" level="INFO">Typing text 'didada' into text field 'name=lastName'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:34.980416" elapsed="0.091455"/>
+</kw>
+<arg>name=lastName</arg>
+<arg>${sur_name}</arg>
+<status status="PASS" start="2026-02-25T16:23:34.686361" elapsed="0.385672"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:34.685948" elapsed="0.386192"/>
+</kw>
+<kw name="Wait until element is ready then scroll and input text" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:35.073028" elapsed="0.020227"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:35.093459" elapsed="0.276265"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:35.370405" level="INFO">Typing text '0811111111' into text field 'name=phoneNumber'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:35.370014" elapsed="0.090277"/>
+</kw>
+<arg>name=phoneNumber</arg>
+<arg>${tel}</arg>
+<status status="PASS" start="2026-02-25T16:23:35.072569" elapsed="0.387836"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:34.685447" elapsed="0.775015"/>
+</kw>
+<kw name="Input text to newPassword" owner="RegisterKeywords">
+<kw name="Wait until element is ready then scroll and input text" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:35.461426" elapsed="0.022538"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:35.484262" elapsed="0.291367"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:35.776276" level="INFO">Typing text 'Aa1234567788' into text field 'name=newPassword'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:35.775973" elapsed="0.167054"/>
+</kw>
+<arg>name=newPassword</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2026-02-25T16:23:35.461159" elapsed="0.482149"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:35.460823" elapsed="0.482603"/>
+</kw>
+<kw name="Input text to confirmPassword" owner="RegisterKeywords">
+<kw name="Wait until element is ready then scroll and input text" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:35.945102" elapsed="0.026855"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:35.972265" elapsed="0.304239"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:36.277564" level="INFO">Typing text 'Aa1234567788' into text field 'name=confirmPassword'.</msg>
+<arg>${locator}</arg>
+<arg>${text}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:36.276840" elapsed="0.094269"/>
+</kw>
+<arg>name=confirmPassword</arg>
+<arg>${confirmpassword}</arg>
+<status status="PASS" start="2026-02-25T16:23:35.944624" elapsed="0.426643"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:35.944034" elapsed="0.427324"/>
+</kw>
+<kw name="Checkbox Should Be Select" owner="RegisterKeywords">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>name=consent</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:36.372213" elapsed="0.278931"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:36.652007" level="INFO">Selecting checkbox 'name=consent'.</msg>
+<arg>name=consent</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:36.651645" elapsed="0.114633"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:36.371876" elapsed="0.394516"/>
+</kw>
+<kw name="Click sunmit when finish" owner="RegisterKeywords">
+<kw name="Wait until element is ready then click element" owner="CommonKeywords">
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<arg>2s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-02-25T16:23:36.767631" elapsed="0.017147"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${locator}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-25T16:23:36.784947" elapsed="0.285924"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:37.071640" level="INFO">Clicking button 'xpath=//button[text()='สมัครสมาชิก']'.</msg>
+<arg>${locator}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-25T16:23:37.071211" elapsed="0.141889"/>
+</kw>
+<arg>xpath=//button[text()='สมัครสมาชิก']</arg>
+<status status="PASS" start="2026-02-25T16:23:36.767249" elapsed="0.446071"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:36.766797" elapsed="0.446633"/>
+</kw>
+<kw name="Wait until page contains element then verify text on final page" owner="RegisterKeywords">
+<kw name="Wait until page contains element then verify text" owner="CommonKeywords">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>${expected_text}</arg>
+<arg>${timeout}</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-02-25T16:23:37.214688" elapsed="1.325943"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-25T16:23:38.559993" level="INFO">Current page contains text 'ระบบได้ส่งรหัส OTP ไปยังเบอร์โทรศัพท์'.</msg>
+<arg>${expected_text}</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-02-25T16:23:38.540981" elapsed="0.019266"/>
+</kw>
+<arg>ระบบได้ส่งรหัส OTP ไปยังเบอร์โทรศัพท์</arg>
+<status status="PASS" start="2026-02-25T16:23:37.214288" elapsed="1.346273"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:37.213854" elapsed="1.346889"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-25T16:23:43.562424" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-25T16:23:38.561260" elapsed="5.001281"/>
+</kw>
+<kw name="Close Window" owner="SeleniumLibrary">
+<doc>Closes currently opened and selected browser window/tab.</doc>
+<status status="PASS" start="2026-02-25T16:23:43.562905" elapsed="0.246079"/>
+</kw>
+<status status="PASS" start="2026-02-25T16:23:27.237544" elapsed="16.572186"/>
+</test>
+<status status="PASS" start="2026-02-25T16:23:27.017639" elapsed="16.793896"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Registertestcase" id="s1" pass="1" fail="0" skip="0">Registertestcase</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

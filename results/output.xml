@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.12 on win32)" generated="2026-02-24T16:44:24.359889" rpa="false" schemaversion="5">
+<suite id="s1" name="Testdemo" source="C:\Users\case\Desktop\testdemo">
+<suite id="s1-s1" name="Testcases" source="C:\Users\case\Desktop\testdemo\testcases">
+<suite id="s1-s1-s1" name="Registertestcase" source="C:\Users\case\Desktop\testdemo\testcases\Registertestcase.robot">
+<test id="s1-s1-s1-t1" name="register" line="12">
+<kw name="Open page" owner="CommonKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-24T16:44:24.673338" level="INFO">Opening browser 'chrome' to base url 'https://futureskill.co/'.</msg>
+<arg>${baseUrl}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-24T16:44:24.672690" elapsed="3.196640"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-24T16:44:27.869746" elapsed="0.188932"/>
+</kw>
+<status status="PASS" start="2026-02-24T16:44:24.671574" elapsed="3.387822"/>
+</kw>
+<status status="PASS" start="2026-02-24T16:44:24.666042" elapsed="3.399654"/>
+</test>
+<status status="PASS" start="2026-02-24T16:44:24.409398" elapsed="3.679813"/>
+</suite>
+<status status="PASS" start="2026-02-24T16:44:24.405511" elapsed="3.752318"/>
+</suite>
+<status status="PASS" start="2026-02-24T16:44:24.364835" elapsed="3.808251"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Testdemo" id="s1" pass="1" fail="0" skip="0">Testdemo</stat>
+<stat name="Testcases" id="s1-s1" pass="1" fail="0" skip="0">Testdemo.Testcases</stat>
+<stat name="Registertestcase" id="s1-s1-s1" pass="1" fail="0" skip="0">Testdemo.Testcases.Registertestcase</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
